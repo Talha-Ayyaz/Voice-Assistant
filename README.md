@@ -1,16 +1,5 @@
-# voice_assistant
+# Voice Assistant
 
-A new Flutter project.
+## Overview
 
-## Getting Started
-
-This project is a starting point for a Flutter application.
-
-A few resources to get you started if this is your first Flutter project:
-
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+Voice Assistant is a Flutter application powered by Google Gemini AI that enables users to interact through natural voice commands. The app can listen, process, and respond intelligently to queries, offering an interactive and hands-free experience. Designed with a clean UI and smooth performance, it showcases the integration of cutting-edge AI with Flutter, making it a practical example of conversational AI in action.
